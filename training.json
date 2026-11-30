@@ -1,6 +1,6 @@
 {
-  "version": 2,
-  "updated": "2026-11-12T01:02:47.709Z",
+  "version": 3,
+  "updated": "2026-11-30T18:58:19.748Z",
   "entries": [
     {
       "triggers": [
@@ -50,5 +50,13 @@
       ],
       "response": "I do not have a specified \"training version\" but this is my first batch of training data using this version."
     }
-  ]
+  ],
+  "persona": {
+    "greetings": [
+      "Greetings.",
+      "Hello.",
+      "Hi there.",
+      "How is your day?"
+    ]
+  }
 }
