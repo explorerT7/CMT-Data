@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T19:06:30.098Z",
+  "updated": "2026-11-30T20:32:51.420Z",
   "entries": [
     {
       "triggers": [
@@ -358,6 +358,349 @@
         "function of the heart"
       ],
       "response": "The heart is a muscular organ that pumps oxygenated blood through blood vessels to tissues throughout the body and sends deoxygenated blood to the lungs. An average adult heart beats roughly 60 to 100 times per minute, pumping around 2,000 gallons of blood every day."
+    },
+    {
+      "triggers": [
+        "calorie"
+      ],
+      "response": "A calorie is a unit of energy that measures how much energy food and drinks provide to your body. In nutrition, food calories are actually kilocalories (1,000 small calories), representing the energy needed to raise the temperature of 1 kilogram of water by 1 degree Celsius."
+    },
+    {
+      "triggers": [
+        "why do onions make you cry",
+        "why do onions make us cry"
+      ],
+      "response": "Cutting an onion releases a volatile gas called syn-propanethial-S-oxide, which irritates the eyes and triggers tear glands to flush it out. Chilling an onion in the refrigerator before slicing slows down the chemical reaction and reduces the amount of gas released."
+    },
+    {
+      "triggers": [
+        "difference between fruits and vegetables",
+        "fruit vs vegetable"
+      ],
+      "response": "Botanically, a fruit develops from the flower of a plant and contains seeds, while a vegetable comes from other parts of the plant like roots, stems, or leaves. By botanical definition, tomatoes, cucumbers, peppers, and pumpkins are all fruits."
+    },
+    {
+      "triggers": [
+        "why is honey never spoiling",
+        "does honey expire",
+        "can honey go bad"
+      ],
+      "response": "Pure honey almost never spoils because its very low moisture content, high acidity, and natural hydrogen peroxide prevent bacteria from growing. Archaeologists have found pots of edible honey in ancient Egyptian tombs that are over 3,000 years old."
+    },
+    {
+      "triggers": [
+        "caffeine",
+        "caffeine work"
+      ],
+      "response": "Caffeine is a natural stimulant found in coffee, tea, and cacao that blocks adenosine receptors in the brain, temporarily preventing drowsiness. It typically takes about 15 to 45 minutes for caffeine to peak in your bloodstream."
+    },
+    {
+      "triggers": [
+        "gluten"
+      ],
+      "response": "Gluten is a group of proteins found in cereal grains such as wheat, barley, and rye that gives dough its elasticity and chewy texture. People with celiac disease experience an immune reaction to gluten that damages the small intestine."
+    },
+    {
+      "triggers": [
+        "pi",
+        "value of pi"
+      ],
+      "response": "Pi (π) is a mathematical constant representing the ratio of a circle's circumference to its diameter, approximately equal to 3.14159. Pi is an irrational number, meaning its decimal representation goes on forever without repeating."
+    },
+    {
+      "triggers": [
+        "prime number"
+      ],
+      "response": "A prime number is a whole number greater than 1 that has only two factors: 1 and itself. The smallest prime numbers are 2, 3, 5, 7, 11, and 13; 2 is the only even prime number."
+    },
+    {
+      "triggers": [
+        "fibonacci sequence",
+        "fibonacci"
+      ],
+      "response": "The Fibonacci sequence is a series of numbers in which each number is the sum of the two preceding ones, starting with 0 and 1 (0, 1, 1, 2, 3, 5, 8, 13...). Fibonacci patterns frequently appear in nature, such as in pinecone spirals, sunflower seeds, and nautilus shells."
+    },
+    {
+      "triggers": [
+        "googol"
+      ],
+      "response": "A googol is the number 1 followed by 100 zeros ($10^{100}$). The search engine Google got its name from a playful misspelling of 'googol' to signify vast amounts of information."
+    },
+    {
+      "triggers": [
+        "how many degrees are in a triangle",
+        "angles of a triangle"
+      ],
+      "response": "The interior angles of any flat (Euclidean) triangle always add up to 180 degrees. In an equilateral triangle, all three angles are equal at 60 degrees each."
+    },
+    {
+      "triggers": [
+        "zero divided by zero",
+        "can you divide by zero"
+      ],
+      "response": "Division by zero is undefined in standard arithmetic because no number multiplied by zero can produce a non-zero result. In calculus, expressions like 0/0 are called indeterminate forms and are analyzed using limits."
+    },
+    {
+      "triggers": [
+        "palindrome",
+        "examples of palindromes"
+      ],
+      "response": "A palindrome is a word, phrase, number, or sequence that reads the same backward as forward, such as 'racecar', 'level', or 'madam'. Famous phrase palindromes include 'A man, a plan, a canal, Panama!'"
+    },
+    {
+      "triggers": [
+        "oxymoron"
+      ],
+      "response": "An oxymoron is a figure of speech that pairs two contradictory words together, such as 'jumbo shrimp', 'deafening silence', or 'bittersweet'. Writers use oxymorons to create dramatic contrast, humor, or deeper meaning."
+    },
+    {
+      "triggers": [
+        "metaphor"
+      ],
+      "response": "A metaphor is a figure of speech that directly compares two unrelated things by stating one is the other, such as 'time is a thief'. Unlike a simile, a metaphor does not use the words 'like' or 'as'."
+    },
+    {
+      "triggers": [
+        "who wrote romeo and juliet",
+        "who wrote hamlet"
+      ],
+      "response": "William Shakespeare wrote both 'Romeo and Juliet' and 'Hamlet'. Shakespeare wrote 39 plays and 154 sonnets in late 16th- and early 17th-century England."
+    },
+    {
+      "triggers": [
+        "most spoken language in the world",
+        "most common language"
+      ],
+      "response": "English is the most spoken language globally when counting both native and non-native speakers, while Mandarin Chinese has the most native speakers. Together, English and Mandarin are spoken by well over two billion people worldwide."
+    },
+    {
+      "triggers": [
+        "acronym"
+      ],
+      "response": "An acronym is an abbreviation formed from the initial letters of other words and pronounced as a single word, such as NASA, SCUBA, or RADAR. When the letters are pronounced individually rather than as a word—like FBI or HTML—it is technically called an initialism."
+    },
+    {
+      "triggers": [
+        "rainbows form",
+        "what causes a rainbow"
+      ],
+      "response": "Rainbows form when sunlight enters raindrops, bends (refracts), reflects off the inside back of the droplets, and separates into its component colors. You can only see a rainbow when the Sun is behind you and rain is falling in front of you."
+    },
+    {
+      "triggers": [
+        "why does ice float",
+        "why is ice less dense than water"
+      ],
+      "response": "Ice floats because water expands as it freezes, forming an open crystalline structure that is about 9% less dense than liquid water. This property insulates lakes and oceans from the top down, allowing aquatic life to survive beneath winter ice."
+    },
+    {
+      "triggers": [
+        "what causes thunder and lightning",
+        "why do we see lightning before thunder"
+      ],
+      "response": "Lightning is a massive electrostatic discharge in the atmosphere, and thunder is the shockwave sound produced by the rapid heating and expansion of air around the lightning bolt. Light travels nearly a million times faster than sound, which is why you see lightning before hearing thunder."
+    },
+    {
+      "triggers": [
+        "magnets work",
+        "magnetism"
+      ],
+      "response": "Magnets create an invisible magnetic field caused by the alignment of spinning electrons inside ferromagnetic materials like iron, nickel, and cobalt. Every magnet has a north pole and a south pole; opposite poles attract while like poles repel."
+    },
+    {
+      "triggers": [
+        "static electricity",
+        "why do you get shocked by a doorknob"
+      ],
+      "response": "Static electricity is an imbalance of electric charges on the surface of a material, often built up through friction like walking across carpet. The small shock you feel when touching a metal doorknob is electrons jumping rapidly to balance the charge."
+    },
+    {
+      "triggers": [
+        "why do leaves change color in autumn",
+        "why do leaves turn red and yellow"
+      ],
+      "response": "In autumn, shorter days and cooler temperatures cause trees to stop producing green chlorophyll, revealing yellow and orange pigments (carotenoids) and producing red pigments (anthocyanins). Shedding leaves helps deciduous trees conserve water and energy during winter."
+    },
+    {
+      "triggers": [
+        "where is the eiffel tower",
+        "how tall is the eiffel tower"
+      ],
+      "response": "The Eiffel Tower is located in Paris, France, and stands 1,083 feet (330 meters) tall including its antenna. Built by Gustave Eiffel's company for the 1889 World's Fair, it was originally intended to stand for only 20 years."
+    },
+    {
+      "triggers": [
+        "how long is the great wall of china",
+        "where is the great wall of china"
+      ],
+      "response": "The Great Wall of China stretches over 13,170 miles (21,196 kilometers) across northern China. Contrary to popular myth, the Great Wall is not visible from space with the unaided human eye."
+    },
+    {
+      "triggers": [
+        "where is the grand canyon",
+        "how was the grand canyon formed"
+      ],
+      "response": "The Grand Canyon is located in northern Arizona, USA, and was carved over millions of years primarily by the Colorado River. It is 277 miles long, up to 18 miles wide, and over a mile deep in places."
+    },
+    {
+      "triggers": [
+        "sahara desert",
+        "how big is the sahara"
+      ],
+      "response": "The Sahara is the largest hot desert in the world, covering about 3.6 million square miles (9.2 million square kilometers) across North Africa. Antarctica and the Arctic are technically larger deserts overall because a desert is defined by low precipitation rather than heat."
+    },
+    {
+      "triggers": [
+        "where is mount fuji",
+        "mount fuji"
+      ],
+      "response": "Mount Fuji is an active stratovolcano and the highest peak in Japan, standing 12,389 feet (3,776 meters) tall on Honshu Island. Its symmetrical snow-capped cone is one of Japan's most famous cultural symbols."
+    },
+    {
+      "triggers": [
+        "dead sea",
+        "why do you float in the dead sea"
+      ],
+      "response": "The Dead Sea is a landlocked salt lake bordered by Jordan and Israel, famous for being the lowest land elevation on Earth and having water nearly ten times saltier than the ocean. The extreme salt concentration increases water density, making it effortless for swimmers to float on the surface."
+    },
+    {
+      "triggers": [
+        "how many squares are on a chessboard",
+        "chessboard size"
+      ],
+      "response": "A standard chessboard has 64 squares arranged in an 8-by-8 grid of alternating light and dark colors. Each player starts with 16 pieces: 1 king, 1 queen, 2 rooks, 2 bishops, 2 knights, and 8 pawns."
+    },
+    {
+      "triggers": [
+        "how often are the olympics held",
+        "when are the olympic games"
+      ],
+      "response": "The Olympic Games are held every two years, alternating between the Summer Olympics and the Winter Olympics so each takes place every four years. The modern Olympic Games were revived in Athens, Greece, in 1896."
+    },
+    {
+      "triggers": [
+        "how many players are on a soccer team",
+        "soccer team size"
+      ],
+      "response": "Each soccer (association football) team fields 11 players on the pitch at a time, including one goalkeeper. A standard regulation match consists of two 45-minute halves."
+    },
+    {
+      "triggers": [
+        "marathon distance",
+        "how long is a marathon"
+      ],
+      "response": "A marathon is a long-distance running race with an official distance of 26.2 miles (42.195 kilometers). The race commemorates the ancient Greek legend of Pheidippides running from the town of Marathon to Athens."
+    },
+    {
+      "triggers": [
+        "how many cards are in a standard deck",
+        "deck of cards count"
+      ],
+      "response": "A standard deck of playing cards contains 52 cards divided evenly into four suits (hearts, diamonds, clubs, and spades), plus usually two jokers. Each suit has 13 ranks: Ace, 2 through 10, Jack, Queen, and King."
+    },
+    {
+      "triggers": [
+        "who painted the mona lisa",
+        "where is the mona lisa"
+      ],
+      "response": "Leonardo da Vinci painted the Mona Lisa in the early 16th century, and it is displayed at the Louvre Museum in Paris, France. The painting is famous for the subject's enigmatic expression and da Vinci's 'sfumato' shading technique."
+    },
+    {
+      "triggers": [
+        "how many keys are on a standard piano",
+        "piano keys count"
+      ],
+      "response": "A standard full-size piano has 88 keys: 52 white keys and 36 black keys. Those 88 keys span seven full octaves plus a few extra notes."
+    },
+    {
+      "triggers": [
+        "who invented the telephone",
+        "when was the telephone invented"
+      ],
+      "response": "Alexander Graham Bell was awarded the first U.S. patent for the telephone in 1876. The first words spoken over Bell's working telephone were 'Mr. Watson, come here, I want to see you.'"
+    },
+    {
+      "triggers": [
+        "who discovered penicillin",
+        "penicillin"
+      ],
+      "response": "Scottish scientist Alexander Fleming discovered penicillin in 1928 when he noticed a mold contaminating a petri dish was killing surrounding bacteria. Penicillin became the world's first widely used antibiotic, saving millions of lives."
+    },
+    {
+      "triggers": [
+        "origami"
+      ],
+      "response": "Origami is the traditional Japanese art of folding flat sheets of paper into intricate sculptures and shapes without cutting or gluing. The word comes from the Japanese words 'ori' (folding) and 'kami' (paper)."
+    },
+    {
+      "triggers": [
+        "do penguins live at the north pole",
+        "where do penguins live"
+      ],
+      "response": "Penguins live almost exclusively in the Southern Hemisphere, including Antarctica, South America, South Africa, Australia, and New Zealand—not at the North Pole. The Galápagos penguin is the only species that naturally ventures slightly north of the equator."
+    },
+    {
+      "triggers": [
+        "how many hearts does an earthworm have",
+        "earthworm hearts"
+      ],
+      "response": "Earthworms don't have a true multi-chambered heart, but they have five pairs of aortic arches that pump blood through their bodies. Earthworms also breathe directly through their moist skin rather than using lungs."
+    },
+    {
+      "triggers": [
+        "only mammal capable of true flight",
+        "can bats fly"
+      ],
+      "response": "Bats are the only mammals capable of true, sustained flight. Flying squirrels and sugar gliders can glide long distances using skin membranes, but they cannot flap to gain altitude."
+    },
+    {
+      "triggers": [
+        "why do flamingos stand on one leg",
+        "flamingos on one leg"
+      ],
+      "response": "Flamingos stand on one leg primarily to conserve body heat and reduce muscle fatigue. Their leg joints naturally lock into place when standing on one foot, requiring almost no muscular effort."
+    },
+    {
+      "triggers": [
+        "how long is a day on venus",
+        "venus rotation"
+      ],
+      "response": "One full rotation (sidereal day) on Venus takes 243 Earth days, which is actually longer than Venus's 225-Earth-day orbit around the Sun. Venus also rotates backward (clockwise) compared to most other planets, so the Sun rises in the west and sets in the east."
+    },
+    {
+      "triggers": [
+        "hardest natural substance on earth",
+        "hardest mineral"
+      ],
+      "response": "Diamond is the hardest known natural substance on Earth, scoring a 10 out of 10 on the Mohs mineral hardness scale. Diamonds are made of pure carbon atoms arranged in a rigid crystal lattice formed under extreme heat and pressure deep underground."
+    },
+    {
+      "triggers": [
+        "how many teeth do adult humans have",
+        "number of adult teeth"
+      ],
+      "response": "A full set of adult human teeth consists of 32 teeth, including four wisdom teeth. Children start with 20 primary ('baby') teeth before their permanent teeth come in."
+    },
+    {
+      "triggers": [
+        "leap year",
+        "why do we have leap years"
+      ],
+      "response": "A leap year occurs every four years (with certain century exceptions) by adding February 29 to keep our calendar aligned with Earth's orbit around the Sun. Earth actually takes about 365.2422 days to orbit the Sun, so the extra day prevents the seasons from drifting over time."
+    },
+    {
+      "triggers": [
+        "tsunami vs tidal wave",
+        "are tsunamis tidal waves"
+      ],
+      "response": "Tsunamis are caused by underwater earthquakes, volcanoes, or landslides, whereas tidal waves are shallow-water waves driven by the gravitational pull of the Moon and Sun. Scientists avoid calling tsunamis 'tidal waves' because they have nothing to do with ocean tides."
+    },
+    {
+      "triggers": [
+        "sonic boom",
+        "sonic boom happen"
+      ],
+      "response": "A sonic boom is the thunder-like noise created when an object travels through the air faster than the speed of sound (Mach 1), compressing air pressure waves into a shockwave. At sea level, the speed of sound is roughly 767 mph (1,235 km/h)."
     }
   ],
   "synonyms": [
