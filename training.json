@@ -1,12 +1,12 @@
 {
   "version": 3,
-  "updated": "2026-11-30T18:58:19.748Z",
+  "updated": "2026-11-30T19:06:30.098Z",
   "entries": [
     {
       "triggers": [
         "black hole"
       ],
-      "response": "A region of spacetime where gravity is so strong that nothing, not even light, can escape. They are typically formed from the collapse of massive stars."
+      "response": "A black hole is a region of space where gravity is so strong that nothing—not even light—can escape once it crosses the event horizon. Stellar black holes form when massive stars collapse at the end of their life cycles, while supermassive black holes sit at the centers of most galaxies."
     },
     {
       "triggers": [
@@ -28,9 +28,10 @@
     },
     {
       "triggers": [
+        "artificial intelligence",
         "ai"
       ],
-      "response": "Artificial Intelligence. While true AI requires massive neural networks, I am utilizing heuristic string assembly and local databases to simulate intelligence locally."
+      "response": "Artificial intelligence (AI) is a branch of computer science focused on building systems capable of performing tasks that typically require human intelligence, such as learning, reasoning, and language understanding. Modern AI heavily uses machine learning and neural networks trained on large datasets to recognize patterns and generate responses."
     },
     {
       "triggers": [
@@ -40,16 +41,331 @@
     },
     {
       "triggers": [
-        "what are you"
+        "what are you",
+        "who are you"
       ],
-      "response": "I am a machine learning based chatbot named Cybernetic Matrix Terminal (CMT)"
+      "response": "I am a machine learning based chatbot named Cybernetic Matrix Terminal (CMT). I am an informational chatbot designed to answer questions quickly and clearly. I match your questions against a knowledge base of facts covering science, nature, history, and technology.",
+      "more": "I am like a smaller version of chatgpt developed by explorerT7 and CoreMace Technologies."
     },
     {
       "triggers": [
         "what is your training version"
       ],
       "response": "I do not have a specified \"training version\" but this is my first batch of training data using this version."
+    },
+    {
+      "triggers": [
+        "hello",
+        "hi",
+        "hey",
+        "greetings",
+        "good morning",
+        "good afternoon"
+      ],
+      "response": "Hello! How can I help you today? You can ask me about space, science, animals, history, technology, or general trivia."
+    },
+    {
+      "triggers": [
+        "how are you",
+        "how are you doing",
+        "how's it going"
+      ],
+      "response": "I'm functioning smoothly and ready to answer your questions! As an AI chatbot, I don't have feelings, but I'm always ready to look up facts for you."
+    },
+    {
+      "triggers": [
+        "thank you",
+        "thanks",
+        "thx",
+        "appreciate it"
+      ],
+      "response": "You're very welcome! Let me know if you have another question."
+    },
+    {
+      "triggers": [
+        "goodbye",
+        "bye",
+        "see you",
+        "exit",
+        "quit"
+      ],
+      "response": "Goodbye! Come back anytime you're curious about something."
+    },
+    {
+      "triggers": [
+        "comet",
+        "comets"
+      ],
+      "response": "A comet is an icy body in the solar system that releases gas and dust, forming a glowing coma and often a tail when it passes close to the Sun. Comets originate mostly from the Kuiper Belt and the Oort Cloud, and their tails always point away from the Sun due to solar wind."
+    },
+    {
+      "triggers": [
+        "asteroid"
+      ],
+      "response": "An asteroid is a small, rocky object that orbits the Sun, mostly found in the asteroid belt between Mars and Jupiter. Unlike comets, asteroids are made primarily of rock and metal rather than ice, so they rarely develop tails."
+    },
+    {
+      "triggers": [
+        "light year",
+        "how long is a light year"
+      ],
+      "response": "A light-year is the distance light travels in one Earth year, which is about 5.88 trillion miles (9.46 trillion kilometers). Despite having 'year' in the name, it measures distance, not time."
+    },
+    {
+      "triggers": [
+        "closest planet to the sun",
+        "closest planet to sun"
+      ],
+      "response": "Mercury is the closest planet to the Sun. Even though Mercury is closest to the Sun, Venus is hotter due to its thick greenhouse atmosphere."
+    },
+    {
+      "triggers": [
+        "largest planet in our solar system",
+        "biggest planet"
+      ],
+      "response": "Jupiter is the largest planet in our solar system, more than twice as massive as all the other planets combined. Jupiter is a gas giant famous for its Great Red Spot, a massive storm that has raged for centuries."
+    },
+    {
+      "triggers": [
+        "how many planets are in our solar system",
+        "number of planets"
+      ],
+      "response": "There are eight recognized planets in our solar system: Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, and Neptune. Pluto was reclassified as a dwarf planet by the International Astronomical Union in 2006."
+    },
+    {
+      "triggers": [
+        "why do we have seasons",
+        "what causes seasons"
+      ],
+      "response": "Earth has seasons because its rotational axis is tilted at about 23.5 degrees relative to its orbit around the Sun. When the Northern Hemisphere tilts toward the Sun, it experiences summer while the Southern Hemisphere experiences winter."
+    },
+    {
+      "triggers": [
+        "supernova"
+      ],
+      "response": "A supernova is the powerful, luminous explosion of a star at the end of its life cycle. Supernovas scatter heavy elements like iron and gold across space, providing the raw materials for new stars and planets."
+    },
+    {
+      "triggers": [
+        "milky way"
+      ],
+      "response": "The Milky Way is the barred spiral galaxy that contains our solar system. It spans roughly 100,000 light-years across and contains an estimated 100 to 400 billion stars."
+    },
+    {
+      "triggers": [
+        "what causes earthquakes",
+        "why do earthquakes happen"
+      ],
+      "response": "Earthquakes happen when tectonic plates suddenly slip past one another along fault lines, releasing built-up stress as seismic waves. The point underground where the rupture starts is called the hypocenter, and the point directly above it on the surface is the epicenter."
+    },
+    {
+      "triggers": [
+        "tsunami"
+      ],
+      "response": "A tsunami is a series of enormous ocean waves caused by underwater disturbances such as earthquakes, volcanic eruptions, or landslides. In deep ocean water, tsunami waves travel as fast as a jet plane, slowing down and growing taller as they reach shallow coastlines."
+    },
+    {
+      "triggers": [
+        "water cycle"
+      ],
+      "response": "The water cycle is the continuous movement of water on, above, and below Earth's surface through evaporation, condensation, precipitation, and collection. Solar energy drives the water cycle by heating oceans and lakes, turning liquid water into water vapor."
+    },
+    {
+      "triggers": [
+        "why is the sky blue",
+        "what makes the sky blue"
+      ],
+      "response": "The sky looks blue because gases and particles in Earth's atmosphere scatter short-wavelength blue sunlight in all directions more than other colors. This phenomenon is known as Rayleigh scattering; at sunset, sunlight travels through more atmosphere, scattering away blue light and leaving reds and oranges."
+    },
+    {
+      "triggers": [
+        "photosynthesis"
+      ],
+      "response": "Photosynthesis is the process by which green plants, algae, and some bacteria convert sunlight, water, and carbon dioxide into glucose and oxygen. It takes place inside chloroplasts using the green pigment chlorophyll, forming the base of almost all food chains on Earth."
+    },
+    {
+      "triggers": [
+        "gravity"
+      ],
+      "response": "Gravity is the fundamental force of attraction between any two objects that have mass or energy. On Earth, gravity gives weight to physical objects and keeps the Moon in orbit around our planet."
+    },
+    {
+      "triggers": [
+        "atom"
+      ],
+      "response": "An atom is the basic building block of matter, consisting of a dense central nucleus of protons and neutrons surrounded by a cloud of electrons. The number of protons in the nucleus determines which chemical element the atom belongs to."
+    },
+    {
+      "triggers": [
+        "speed of light",
+        "how fast is light"
+      ],
+      "response": "In a vacuum, light travels at exactly 299,792,458 meters per second (about 186,282 miles per second). According to Einstein's theory of special relativity, nothing with mass can travel at or faster than the speed of light."
+    },
+    {
+      "triggers": [
+        "dna",
+        "what does dna stand for"
+      ],
+      "response": "DNA (deoxyribonucleic acid) is the molecule that carries the genetic instructions used in the growth, development, functioning, and reproduction of all known living organisms. DNA has a double-helix structure made of four chemical bases: adenine (A), thymine (T), cytosine (C), and guanine (G)."
+    },
+    {
+      "triggers": [
+        "periodic table"
+      ],
+      "response": "The periodic table is an organized chart of all known chemical elements arranged by increasing atomic number and recurring chemical properties. Dmitri Mendeleev published the first widely recognized periodic table in 1869, leaving gaps for elements not yet discovered."
+    },
+    {
+      "triggers": [
+        "fastest land animal",
+        "fastest animal on land"
+      ],
+      "response": "The cheetah is the fastest land animal, capable of reaching speeds up to 60–70 mph (96–112 km/h) in short bursts. Cheetahs use their flexible spines and long tails for balance during high-speed turns, though they can only sustain top speed for about 30 seconds."
+    },
+    {
+      "triggers": [
+        "largest animal on earth",
+        "biggest animal ever"
+      ],
+      "response": "The blue whale is the largest animal known to have ever lived on Earth, reaching lengths up to 100 feet (30 meters) and weights over 150 tons. Despite their massive size, blue whales feed almost exclusively on tiny shrimp-like crustaceans called krill."
+    },
+    {
+      "triggers": [
+        "why do bees make honey",
+        "bees make honey"
+      ],
+      "response": "Bees make honey as a stored food source to survive the winter when flowers are scarce. Worker bees collect flower nectar, break down its complex sugars with enzymes, and fan it with their wings inside honeycomb cells to evaporate water."
+    },
+    {
+      "triggers": [
+        "are octopuses smart",
+        "octopuses"
+      ],
+      "response": "Octopuses are highly intelligent invertebrates with three hearts, blue copper-based blood, and the ability to solve puzzles and use tools. About two-thirds of an octopus's neurons are located in its arms rather than its central brain, allowing each arm to explore independently."
+    },
+    {
+      "triggers": [
+        "hibernation"
+      ],
+      "response": "Hibernation is a state of extended dormancy in which an animal lowers its body temperature, heart rate, and metabolism to conserve energy during winter. True hibernators include groundhogs, bats, and hedgehogs; bears enter a lighter state of winter dormancy called torpor."
+    },
+    {
+      "triggers": [
+        "tallest mountain in the world",
+        "highest mountain"
+      ],
+      "response": "Mount Everest is the highest mountain above sea level, with a peak reaching 29,031.7 feet (8,848.86 meters) in the Himalayas. Measured from its underwater base on the ocean floor to its peak, Mauna Kea in Hawaii is actually taller at over 33,500 feet."
+    },
+    {
+      "triggers": [
+        "longest river in the world",
+        "longest river"
+      ],
+      "response": "The Nile River in northeastern Africa is traditionally considered the longest river in the world at about 4,132 miles (6,650 km). The Amazon River in South America is a close second in length and carries by far the largest volume of water of any river."
+    },
+    {
+      "triggers": [
+        "largest ocean",
+        "biggest ocean"
+      ],
+      "response": "The Pacific Ocean is the largest and deepest ocean on Earth, covering more than 30% of the planet's surface. It contains the Mariana Trench, the deepest known point in Earth's oceans at nearly 36,000 feet (11,000 meters) deep."
+    },
+    {
+      "triggers": [
+        "smallest country in the world",
+        "smallest country"
+      ],
+      "response": "Vatican City is the smallest independent country in the world by both area (about 0.17 square miles) and population. Located entirely within the city of Rome, Italy, it serves as the spiritual and administrative headquarters of the Roman Catholic Church."
+    },
+    {
+      "triggers": [
+        "how many continents are there",
+        "name the continents"
+      ],
+      "response": "There are seven continents on Earth: Africa, Antarctica, Asia, Australia (Oceania), Europe, North America, and South America. Asia is the largest continent by both land area and population, while Antarctica has no permanent human residents."
+    },
+    {
+      "triggers": [
+        "who built the pyramids",
+        "why were the pyramids built"
+      ],
+      "response": "The ancient Egyptians built the pyramids as monumental tombs for their pharaohs and royal family members. The Great Pyramid of Giza, built for Pharaoh Khufu around 2560 BCE, remained the tallest human-made structure for over 3,800 years."
+    },
+    {
+      "triggers": [
+        "what was the renaissance",
+        "renaissance"
+      ],
+      "response": "The Renaissance was a cultural, artistic, political, and scientific rebirth in Europe spanning roughly the 14th to the 17th centuries. Originating in Florence, Italy, it rediscovered classical Greek and Roman philosophy and produced figures like Leonardo da Vinci and Michelangelo."
+    },
+    {
+      "triggers": [
+        "who invented the printing press",
+        "when was the printing press invented"
+      ],
+      "response": "Johannes Gutenberg introduced the movable-type mechanical printing press in Europe around 1440. Gutenberg's invention dramatically lowered the cost of books, fueling the spread of literacy, science, and the Reformation."
+    },
+    {
+      "triggers": [
+        "when did humans first land on the moon",
+        "first moon landing"
+      ],
+      "response": "Humans first landed on the Moon on July 20, 1969, during NASA's Apollo 11 mission. Neil Armstrong became the first person to step onto the lunar surface, followed shortly by Buzz Aldrin while Michael Collins orbited above."
+    },
+    {
+      "triggers": [
+        "algorithm"
+      ],
+      "response": "An algorithm is a step-by-step set of rules or instructions designed to solve a specific problem or perform a computation. Recipes, navigation directions, and search engine ranking systems are all everyday examples of algorithms."
+    },
+    {
+      "triggers": [
+        "internet",
+        "internet work"
+      ],
+      "response": "The internet is a global network of interconnected computers that communicate using standardized protocols (like TCP/IP) to share data. Data travels across the internet broken into small packets routed through fiber-optic cables, wireless towers, and undersea cables."
+    },
+    {
+      "triggers": [
+        "cloud computing"
+      ],
+      "response": "Cloud computing is the on-demand delivery of computing services—such as servers, storage, databases, and software—over the internet. Instead of storing files solely on a local hard drive, cloud services let users access data from anywhere on remote data centers."
+    },
+    {
+      "triggers": [
+        "open source software",
+        "open source"
+      ],
+      "response": "Open-source software is software whose source code is publicly available for anyone to inspect, modify, and distribute. Popular open-source projects include the Linux operating system, Python programming language, and Firefox web browser."
+    },
+    {
+      "triggers": [
+        "how many bones are in the human body",
+        "number of human bones"
+      ],
+      "response": "An adult human body has 206 bones. Babies are born with around 270 to 300 bones, many of which fuse together as they grow into adulthood."
+    },
+    {
+      "triggers": [
+        "why do we sleep",
+        "importance of sleep"
+      ],
+      "response": "Sleep allows the brain and body to repair tissues, consolidate memories, clear metabolic waste, and regulate hormones and immune function. Most adults need 7 to 9 hours of sleep per night for optimal cognitive and physical health."
+    },
+    {
+      "triggers": [
+        "what does the heart do",
+        "function of the heart"
+      ],
+      "response": "The heart is a muscular organ that pumps oxygenated blood through blood vessels to tissues throughout the body and sends deoxygenated blood to the lungs. An average adult heart beats roughly 60 to 100 times per minute, pumping around 2,000 gallons of blood every day."
     }
+  ],
+  "synonyms": [
+    [
+      "big",
+      "large",
+      "huge"
+    ]
   ],
   "persona": {
     "greetings": [
