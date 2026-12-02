@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-11-30T20:32:51.420Z",
+  "updated": "2026-12-02T14:34:49.001Z",
   "entries": [
     {
       "triggers": [
@@ -701,6 +701,448 @@
         "sonic boom happen"
       ],
       "response": "A sonic boom is the thunder-like noise created when an object travels through the air faster than the speed of sound (Mach 1), compressing air pressure waves into a shockwave. At sea level, the speed of sound is roughly 767 mph (1,235 km/h)."
+    },
+    {
+      "triggers": [
+        "what is a variable in programming",
+        "define variable"
+      ],
+      "response": "In programming, a variable is a named storage location in memory that holds a value which can change while a program runs.",
+      "more": "Common data types stored in variables include integers, floating-point numbers, strings of text, and booleans (true/false)."
+    },
+    {
+      "triggers": [
+        "what is a bug in software",
+        "why are computer glitches called bugs"
+      ],
+      "response": "A software bug is an error, flaw, or unintended behavior in a computer program that causes it to produce incorrect results or crash.",
+      "more": "The term became famous in 1947 when engineers found an actual moth trapped inside a relay of the Harvard Mark II computer."
+    },
+    {
+      "triggers": [
+        "what is encryption",
+        "define encryption"
+      ],
+      "response": "Encryption is the process of scrambling readable data (plaintext) into an unreadable format (ciphertext) so only authorized parties with the correct key can decode it.",
+      "more": "Modern web browsing uses TLS/HTTPS encryption to protect passwords, messages, and payment details in transit."
+    },
+    {
+      "triggers": [
+        "what is phishing",
+        "define phishing"
+      ],
+      "response": "Phishing is a cyberattack in which scammers disguise themselves as trustworthy organizations via email, text, or fake websites to trick people into revealing passwords or financial details.",
+      "more": "Checking the sender's actual email domain and avoiding urgent links are key ways to spot phishing attempts."
+    },
+    {
+      "triggers": [
+        "what is a firewall",
+        "define firewall"
+      ],
+      "response": "A firewall is a network security system that monitors and filters incoming and outgoing traffic based on predetermined security rules.",
+      "more": "Firewalls act as a barrier between a trusted internal network and untrusted external networks like the internet."
+    },
+    {
+      "triggers": [
+        "what is binary code",
+        "how does binary work"
+      ],
+      "response": "Binary code is a base-2 numbering system used by computers that represents all data and instructions using only two digits: 0 and 1.",
+      "more": "Each 0 or 1 is called a 'bit', and eight bits grouped together form a 'byte'."
+    },
+    {
+      "triggers": [
+        "what is an api",
+        "define api",
+        "what does api stand for"
+      ],
+      "response": "An API (Application Programming Interface) is a set of rules and protocols that allows different software applications to communicate and share data with each other.",
+      "more": "For example, a weather app uses an API to fetch live forecast data from a meteorological server."
+    },
+    {
+      "triggers": [
+        "what was the silk road",
+        "define silk road"
+      ],
+      "response": "The Silk Road was an ancient network of overland and maritime trade routes connecting East Asia with the Middle East and Europe from around 130 BCE to the 1450s.",
+      "more": "Besides silk, spices, and precious metals, the routes spread ideas, technologies like papermaking, and religions across continents."
+    },
+    {
+      "triggers": [
+        "who was cleopatra",
+        "tell me about cleopatra"
+      ],
+      "response": "Cleopatra VII was the last active ruler of the Ptolemaic Kingdom of Egypt, reigning from 51 to 30 BCE.",
+      "more": "Although she ruled Egypt, Cleopatra was of Macedonian Greek descent and was the first Ptolemaic ruler to learn the Egyptian language."
+    },
+    {
+      "triggers": [
+        "what was the magna carta",
+        "define magna carta"
+      ],
+      "response": "The Magna Carta was a royal charter of rights agreed to by King John of England in 1215 that established the principle that everyone—including the king—is subject to the law.",
+      "more": "It influenced later constitutional documents around the world, including the United States Constitution and Bill of Rights."
+    },
+    {
+      "triggers": [
+        "what caused the fall of the western roman empire",
+        "when did rome fall"
+      ],
+      "response": "The Western Roman Empire fell in 476 CE due to a combination of political instability, economic crisis, military overexpansion, and repeated invasions by Germanic tribes.",
+      "more": "The Eastern Roman Empire, known as the Byzantine Empire, survived for nearly another thousand years until 1453."
+    },
+    {
+      "triggers": [
+        "what was the industrial revolution",
+        "define industrial revolution"
+      ],
+      "response": "The Industrial Revolution was a period from the late 18th to the 19th century when economies shifted from agrarian handcraft production to machine-based manufacturing in factories.",
+      "more": "Beginning in Great Britain, it introduced steam engines, mechanized textile mills, railways, and rapid urbanization."
+    },
+    {
+      "triggers": [
+        "who was the first person in space",
+        "first human in space"
+      ],
+      "response": "Soviet cosmonaut Yuri Gagarin became the first human to journey into outer space on April 12, 1961, aboard Vostok 1.",
+      "more": "His flight completed one orbit around Earth and lasted 108 minutes."
+    },
+    {
+      "triggers": [
+        "who is zeus",
+        "zeus in greek mythology"
+      ],
+      "response": "In ancient Greek mythology, Zeus is the king of the Olympian gods and the god of the sky, lightning, and thunder.",
+      "more": "His Roman mythological counterpart is Jupiter, and his symbols include the thunderbolt and the eagle."
+    },
+    {
+      "triggers": [
+        "who is thor",
+        "thor in norse mythology"
+      ],
+      "response": "In Norse mythology, Thor is the hammer-wielding god associated with thunder, lightning, storms, and strength.",
+      "more": "His enchanted hammer, Mjölnir, was forged by dwarves and always returned to his hand when thrown."
+    },
+    {
+      "triggers": [
+        "what is a phoenix",
+        "phoenix myth"
+      ],
+      "response": "A phoenix is a mythical immortal bird that bursts into flames at the end of its life cycle and is reborn anew from its own ashes.",
+      "more": "Stories of the phoenix appear in ancient Greek, Egyptian, and Persian traditions as a symbol of renewal."
+    },
+    {
+      "triggers": [
+        "what is medusa",
+        "medusa in greek mythology"
+      ],
+      "response": "In Greek mythology, Medusa was a Gorgon with living venomous snakes in place of hair whose gaze turned anyone who looked directly at her into stone.",
+      "more": "According to myth, the hero Perseus defeated Medusa by viewing her reflection in a polished shield."
+    },
+    {
+      "triggers": [
+        "what is atlantis",
+        "legend of atlantis"
+      ],
+      "response": "Atlantis is a fictional island civilization first described by the ancient Greek philosopher Plato around 360 BCE as an allegory about hubris and naval power.",
+      "more": "Despite centuries of speculation, mainstream historians and archaeologists agree Atlantis was a philosophical parable rather than a real place."
+    },
+    {
+      "triggers": [
+        "what is deja vu",
+        "why do we get deja vu"
+      ],
+      "response": "Déjà vu is the eerie sensation that you have already experienced a current situation, even though you know it is happening for the first time.",
+      "more": "Scientists believe it often occurs when the brain's memory circuits briefly misfire, triggering a false sense of familiarity."
+    },
+    {
+      "triggers": [
+        "what is the placebo effect",
+        "define placebo effect"
+      ],
+      "response": "The placebo effect occurs when a person experiences real physical or psychological improvement after receiving an inactive treatment (like a sugar pill) simply because they believe it will work.",
+      "more": "Clinical trials compare new medicines against placebos to prove the drug works beyond expectation alone."
+    },
+    {
+      "triggers": [
+        "what is confirmation bias",
+        "define confirmation bias"
+      ],
+      "response": "Confirmation bias is the psychological tendency to search for, interpret, and remember information in a way that confirms your preexisting beliefs.",
+      "more": "Being aware of confirmation bias helps people evaluate evidence more objectively."
+    },
+    {
+      "triggers": [
+        "what is muscle memory",
+        "how does muscle memory work"
+      ],
+      "response": "Muscle memory is a form of procedural memory where repeating a physical task—like riding a bike or typing—creates strong neural pathways in the brain so you can perform it without conscious effort.",
+      "more": "The memory is actually stored in your central nervous system, not inside the muscles themselves."
+    },
+    {
+      "triggers": [
+        "why do we yawn",
+        "are yawns contagious"
+      ],
+      "response": "Yawning involves taking a deep breath and stretching the eardrums, which researchers think helps cool the brain and increase alertness.",
+      "more": "Contagious yawning is linked to social empathy and is observed not only in humans, but also in chimpanzees and dogs."
+    },
+    {
+      "triggers": [
+        "what is renewable energy",
+        "examples of renewable energy"
+      ],
+      "response": "Renewable energy comes from natural sources that replenish faster than they are consumed, such as sunlight, wind, moving water, and geothermal heat.",
+      "more": "Unlike fossil fuels"
+    },
+    {
+      "triggers": [
+        "what is the ozone layer",
+        "why is the ozone layer important"
+      ],
+      "response": "The ozone layer is a region of Earth's stratosphere containing high concentrations of ozone gas (O3) that absorbs most of the Sun's harmful ultraviolet (UV) radiation.",
+      "more": "Thanks to the 1987 Montreal Protocol banning ozone-depleting CFC chemicals, the ozone hole is slowly recovering."
+    },
+    {
+      "triggers": [
+        "what is biodiversity",
+        "define biodiversity"
+      ],
+      "response": "Biodiversity refers to the variety of all living organisms on Earth, including diversity within species, between species, and across ecosystems.",
+      "more": "High biodiversity makes ecosystems more resilient to disease, extreme weather, and environmental changes."
+    },
+    {
+      "triggers": [
+        "what is composting",
+        "how does composting work"
+      ],
+      "response": "Composting is the natural process of recycling organic matter—such as food scraps, leaves, and yard waste—into nutrient-rich fertilizer for soil.",
+      "more": "Microorganisms, worms, and fungi break down the organic waste when given the right balance of carbon, nitrogen, water, and oxygen."
+    },
+    {
+      "triggers": [
+        "what is a coral reef",
+        "why are coral reefs important"
+      ],
+      "response": "A coral reef is an underwater ecosystem built by colonies of tiny marine animals called coral polyps that secrete calcium carbonate skeletons.",
+      "more": "Although coral reefs cover less than 1% of the ocean floor, they support roughly 25% of all marine species."
+    },
+    {
+      "triggers": [
+        "what is inflation",
+        "define inflation"
+      ],
+      "response": "Inflation is the rate at which the general level of prices for goods and services rises over time, reducing the purchasing power of money.",
+      "more": "Central banks typically aim for a low"
+    },
+    {
+      "triggers": [
+        "what is compound interest",
+        "define compound interest"
+      ],
+      "response": "Compound interest is interest calculated not only on the initial principal amount, but also on the accumulated interest from previous periods.",
+      "more": "Because your interest earns its own interest, savings grow exponentially over long periods of time."
+    },
+    {
+      "triggers": [
+        "what is supply and demand",
+        "law of supply and demand"
+      ],
+      "response": "Supply and demand is a fundamental economic model explaining how prices are determined: when demand rises or supply drops",
+      "more": "prices tend to go up; when supply rises or demand drops"
+    },
+    {
+      "triggers": [
+        "what is gdp",
+        "define gdp",
+        "what does gdp stand for"
+      ],
+      "response": "GDP (Gross Domestic Product) is the total monetary value of all finished goods and services produced within a country's borders during a specific time period.",
+      "more": "Economists use GDP growth rates to measure the overall size and health of a nation's economy."
+    },
+    {
+      "triggers": [
+        "what is a budget",
+        "why is budgeting important"
+      ],
+      "response": "A budget is a financial plan that tracks expected income and expenses over a set period to help manage spending and reach savings goals.",
+      "more": "A popular guideline is the 50/30/20 rule: 50% for needs, 30% for wants, and 20% for savings or debt repayment."
+    },
+    {
+      "triggers": [
+        "what is the international space station",
+        "what is the iss"
+      ],
+      "response": "The International Space Station (ISS) is a habitable artificial satellite and microgravity research laboratory orbiting Earth about 250 miles (400 km) above the surface.",
+      "more": "Traveling at 17,500 mph (28,000 km/h), the ISS orbits Earth roughly every 90 minutes, meaning astronauts see 16 sunrises and sunsets each day."
+    },
+    {
+      "triggers": [
+        "what is a solar eclipse",
+        "how does a solar eclipse happen"
+      ],
+      "response": "A solar eclipse occurs when the Moon passes directly between the Sun and Earth, casting a shadow on Earth and blocking all or part of the Sun's light.",
+      "more": "Looking directly at a partial or annular solar eclipse without certified solar filter glasses can cause permanent eye damage."
+    },
+    {
+      "triggers": [
+        "what is a lunar eclipse",
+        "why does the moon turn red during an eclipse"
+      ],
+      "response": "A lunar eclipse happens when Earth moves directly between the Sun and the Moon, casting Earth's shadow across the lunar surface.",
+      "more": "During a total lunar eclipse, Earth's atmosphere bends red sunlight onto the Moon, giving it a coppery glow often called a 'blood moon'."
+    },
+    {
+      "triggers": [
+        "what is a shooting star",
+        "what is a meteor"
+      ],
+      "response": "A 'shooting star' is actually a meteor—a small piece of space rock or dust burning up brightly as it enters Earth's atmosphere at high speed.",
+      "more": "If a fragment survives the trip through the atmosphere and lands on Earth's surface, it is called a meteorite."
+    },
+    {
+      "triggers": [
+        "how many moons does saturn have",
+        "saturn moons"
+      ],
+      "response": "Saturn has over 140 confirmed moons—more than any other planet in our solar system—with Titan being the largest.",
+      "more": "Titan is larger than the planet Mercury and is the only moon known to have a dense atmosphere and liquid lakes of methane and ethane."
+    },
+    {
+      "triggers": [
+        "why do cats purr",
+        "how do cats purr"
+      ],
+      "response": "Cats purr using rapid contractions of their laryngeal (voice box) muscles, typically when they are content, relaxed, or seeking comfort.",
+      "more": "Scientists have found that the frequency of a cat's purr (25 to 150 Hz) may also promote bone and tissue healing."
+    },
+    {
+      "triggers": [
+        "how do chameleons change color",
+        "why do chameleons change color"
+      ],
+      "response": "Chameleons change color primarily to regulate body temperature, communicate mood, and signal to other chameleons—not just for camouflage.",
+      "more": "They do this by expanding or contracting specialized skin cells containing pigment and microscopic crystals that reflect different wavelengths of light."
+    },
+    {
+      "triggers": [
+        "what is the tallest tree in the world",
+        "tallest tree species"
+      ],
+      "response": "Coast redwoods (Sequoia sempervirens) are the tallest living trees on Earth, growing over 370 feet (115 meters) tall in northern California.",
+      "more": "The tallest known individual redwood, named Hyperion, measures about 380 feet (116 meters) high."
+    },
+    {
+      "triggers": [
+        "why is ocean water salty",
+        "where does ocean salt come from"
+      ],
+      "response": "Ocean water is salty because rainwater slightly erodes rocks on land, carrying dissolved mineral salts via rivers into the sea over millions of years.",
+      "more": "As ocean water evaporates to form clouds, the salt stays behind, keeping seawater at an average salinity of about 3.5%."
+    },
+    {
+      "triggers": [
+        "what is morse code",
+        "define morse code"
+      ],
+      "response": "Morse code is a communication system that encodes letters and numbers into sequences of short signals (dots) and long signals (dashes).",
+      "more": "The international distress signal SOS is represented in Morse code as three dots"
+    },
+    {
+      "triggers": [
+        "how do airplanes fly",
+        "what keeps a plane in the air"
+      ],
+      "response": "Airplanes fly through four aerodynamic forces: thrust moves the plane forward, drag resists it, weight pulls it down, and lift—generated primarily by the curved shape and angle of the wings—pushes it upward.",
+      "more": "As air flows faster over the top of a wing than underneath, lower pressure above helps create upward lift."
+    },
+    {
+      "triggers": [
+        "what is a time zone",
+        "how many time zones are there"
+      ],
+      "response": "A time zone is a geographic region that observes a uniform standard time for legal, commercial, and social purposes.",
+      "more": "While Earth's 24-hour rotation divides cleanly into 24 primary one-hour zones, local borders and half-hour offsets mean there are actually 38 distinct local times used worldwide."
+    },
+    {
+      "triggers": [
+        "why do fingerprints exist",
+        "are fingerprints unique"
+      ],
+      "response": "Fingerprints are tiny friction ridges on human fingertips that improve grip and enhance touch sensitivity.",
+      "more": "Every person's fingerprint pattern—even those of identical twins—is unique because random fetal movements in the womb shape the ridges."
+    },
+    {
+      "triggers": [
+        "what is braille",
+        "who invented braille"
+      ],
+      "response": "Braille is a tactile writing system of raised dots read with the fingertips by people who are blind or visually impaired.",
+      "more": "It was invented in 1824 by Louis Braille, a French teenager who had lost his sight in a childhood accident."
+    },
+    {
+      "triggers": [
+        "how fast does hair grow",
+        "human hair growth rate"
+      ],
+      "response": "Human scalp hair grows at an average rate of about half an inch (1.25 centimeters) per month, or roughly 6 inches (15 centimeters) per year.",
+      "more": "Hair growth speed varies slightly depending on genetics, age, nutrition, and overall health."
+    },
+    {
+      "triggers": [
+        "what is a constellation",
+        "define constellation"
+      ],
+      "response": "A constellation is a recognized pattern or group of stars in the night sky named after mythological figures, animals, or objects.",
+      "more": "The International Astronomical Union officially recognizes 88 constellations covering the entire celestial sphere."
+    },
+    {
+      "triggers": [
+        "what is photosynthesis vs cellular respiration",
+        "cellular respiration"
+      ],
+      "response": "While photosynthesis uses sunlight to turn carbon dioxide and water into glucose and oxygen, cellular respiration breaks down glucose with oxygen to release usable cellular energy (ATP).",
+      "more": "Plants perform both photosynthesis and cellular respiration, whereas animals rely solely on cellular respiration."
+    },
+    {
+      "triggers": [
+        "what is the scientific method",
+        "steps of the scientific method"
+      ],
+      "response": "The scientific method is a systematic process for investigating phenomena by making observations, forming a hypothesis, conducting experiments, analyzing data, and drawing conclusions.",
+      "more": "Results must be repeatable and peer-reviewed so other scientists can verify the findings."
+    },
+    {
+      "triggers": [
+        "what is an ecosystem",
+        "define ecosystem"
+      ],
+      "response": "An ecosystem is a biological community of interacting organisms—plants, animals, and microbes—together with their physical non-living environment like air, water, and soil.",
+      "more": "Ecosystems can be as small as a tide pool or as vast as the Amazon rainforest."
+    },
+    {
+      "triggers": [
+        "what is nocturnal",
+        "define nocturnal animals"
+      ],
+      "response": "Nocturnal animals are active primarily during the night and sleep during the day, such as owls, bats, raccoons, and many desert creatures.",
+      "more": "Nocturnal adaptations often include large eyes for low-light vision, heightened hearing, and keen sense of smell."
+    },
+    {
+      "triggers": [
+        "what is a fossil",
+        "how do fossils form"
+      ],
+      "response": "A fossil is the preserved remains, impression, or trace of an ancient organism from a past geological age, typically preserved in sedimentary rock.",
+      "more": "Most fossils form when an organism is quickly buried by mud or sand"
+    },
+    {
+      "triggers": [
+        "what is a continent vs a country",
+        "difference between continent and country"
+      ],
+      "response": "A continent is a massive continuous landmass on Earth (such as Africa or Asia), while a country is a politically defined nation with its own government and borders.",
+      "more": "Australia is unique because it is both a single country and the smallest continent."
     }
   ],
   "synonyms": [
