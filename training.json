@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T15:32:32.934Z",
+  "updated": "2026-12-02T15:51:01.954Z",
   "entries": [
     {
       "triggers": [
@@ -1143,6 +1143,227 @@
       ],
       "response": "A continent is a massive continuous landmass on Earth (such as Africa or Asia), while a country is a politically defined nation with its own government and borders.",
       "more": "Australia is unique because it is both a single country and the smallest continent."
+    },
+    {
+      "triggers": [
+        "lebron james",
+        "lebron james bio"
+      ],
+      "response": "LeBron James (born December 30, 1984, in Akron, Ohio) is an American professional basketball player widely regarded as one of the greatest players in NBA history. Standing 6 feet 9 inches tall and weighing 250 pounds, he entered the NBA straight out of St. Vincent-St. Mary High School as the No. 1 overall pick in 2003."
+    },
+    {
+      "triggers": [
+        "when was lebron james born",
+        "how old is lebron james",
+        "lebron birthday"
+      ],
+      "response": "LeBron James was born on December 30, 1984, in Akron, Ohio. He played in his record-breaking 23rd and 24th NBA seasons in his early forties."
+    },
+    {
+      "triggers": [
+        "what team does lebron james play for",
+        "lebron current team",
+        "lebron teams"
+      ],
+      "response": "LeBron James plays for the Philadelphia 76ers, having signed a two-year contract with them in July 2026 after playing for the Cavaliers, Heat, and Lakers. Over his career, he has played for the Cleveland Cavaliers (2003–2010, 2014–2018), Miami Heat (2010–2014), Los Angeles Lakers (2018–2026), and Philadelphia 76ers (2026–present)."
+    },
+    {
+      "triggers": [
+        "when was lebron drafted",
+        "lebron draft class",
+        "what pick was lebron"
+      ],
+      "response": "LeBron James was selected 1st overall in the first round of the 2003 NBA Draft by his hometown team, the Cleveland Cavaliers. The iconic 2003 draft class also featured future Hall of Famers Carmelo Anthony, Chris Bosh, and Dwyane Wade."
+    },
+    {
+      "triggers": [
+        "lebron james height and weight",
+        "how tall is lebron james"
+      ],
+      "response": "LeBron James is 6 feet 9 inches (2.06 meters) tall and weighs 250 pounds (113 kg). His combination of size, speed, and court vision allowed him to play and guard all five positions on the court."
+    },
+    {
+      "triggers": [
+        "lebron james nicknames",
+        "lebron nicknames"
+      ],
+      "response": "LeBron James's most famous nicknames are 'King James', 'The Chosen One', 'Bron', and 'LBJ'. Sports Illustrated famously put 'The Chosen One' on its cover when LeBron was still a high school junior in 2002."
+    },
+    {
+      "triggers": [
+        "how many championships has lebron won",
+        "lebron nba rings",
+        "lebron titles"
+      ],
+      "response": "LeBron James has won four NBA championships: in 2012 and 2013 with the Miami Heat, 2016 with the Cleveland Cavaliers, and 2020 with the Los Angeles Lakers. He is the only player in NBA history to win NBA Finals MVP with three different franchises."
+    },
+    {
+      "triggers": [
+        "how many mvps does lebron have",
+        "lebron mvp awards"
+      ],
+      "response": "LeBron James has won four regular-season NBA MVP awards (2009, 2010, 2012, and 2013) and four NBA Finals MVP awards (2012, 2013, 2016, and 2020). He also won the inaugural NBA In-Season Tournament (NBA Cup) MVP in 2023 and the 2024 Paris Olympics men's basketball MVP."
+    },
+    {
+      "triggers": [
+        "how many olympic medals does lebron have",
+        "lebron olympics"
+      ],
+      "response": "LeBron James has won four Olympic medals with Team USA: three gold medals (2008 Beijing, 2012 London, 2024 Paris) and one bronze medal (2004 Athens). In 2025, while still an active NBA player, he was inducted into the Naismith Memorial Basketball Hall of Fame as a member of the 2008 'Redeem Team'."
+    },
+    {
+      "triggers": [
+        "how many all star games has lebron played in",
+        "lebron all star selections"
+      ],
+      "response": "LeBron James is a 22-time NBA All-Star and a 21-time All-NBA selection. He has also won three NBA All-Star Game MVP awards (2006, 2008, and 2018) and earned six All-Defensive Team selections."
+    },
+    {
+      "triggers": [
+        "is lebron the all time leading scorer",
+        "when did lebron break the scoring record"
+      ],
+      "response": "Yes, LeBron James is the NBA's all-time leading scorer, surpassing Kareem Abdul-Jabbar's 38,387 points on February 7, 2023. In March 2024, he became the first player in NBA history to reach 40,000 regular-season career points."
+    },
+    {
+      "triggers": [
+        "40k 10k 10k club",
+        "lebron 40000 10000 10000"
+      ],
+      "response": "LeBron James is the sole member of the NBA's 40,000-point, 10,000-rebound, and 10,000-assist club. In November 2026 with the 76ers, he also passed Jason Kidd for 3rd place on the NBA's all-time career assists list."
+    },
+    {
+      "triggers": [
+        "how many seasons has lebron played",
+        "lebron longevity record"
+      ],
+      "response": "LeBron James set the NBA record for most seasons played, surpassing Vince Carter's 22-season mark, and holds the record for most regular-season games played. He has maintained elite all-around production into his 40s, including recording a 25-point, 12-assist, 10-rebound triple-double for Philadelphia against Miami in November 2026."
+    },
+    {
+      "triggers": [
+        "lebron career high in points",
+        "most points lebron ever scored"
+      ],
+      "response": "LeBron James's single-game career high is 61 points, which he scored for the Miami Heat against the Charlotte Bobcats on March 3, 2014. He shot 22-of-33 from the field and 8-of-10 from three-point range in that game."
+    },
+    {
+      "triggers": [
+        "what happened in the 2016 nba finals",
+        "3-1 comeback lebron"
+      ],
+      "response": "In the 2016 NBA Finals, LeBron James led the Cleveland Cavaliers back from a 3–1 series deficit to defeat the 73-win Golden State Warriors, ending Cleveland's 52-year major sports championship drought. He became the first player in NBA history to lead both teams in points, rebounds, assists, steals, and blocks across an entire playoff series, highlighted by 'The Block' on Andre Iguodala in Game 7."
+    },
+    {
+      "triggers": [
+        "did lebron play with his son",
+        "bronny james lebron"
+      ],
+      "response": "Yes, LeBron James and his eldest son, Bronny James, made NBA history in October 2024 as the first father-son duo to play together in an NBA game while with the Los Angeles Lakers. Bronny was drafted by the Lakers in the second round of the 2024 NBA Draft."
+    },
+    {
+      "triggers": [
+        "i promise school",
+        "lebron james charity"
+      ],
+      "response": "The I PROMISE School is a public elementary school in Akron, Ohio, opened in 2018 through a partnership between the LeBron James Family Foundation and Akron Public Schools. The program provides wraparound support for at-risk students and their families, including free tuition, meals, bicycles, and guaranteed college tuition at the University of Akron for graduates."
+    },
+    {
+      "triggers": [
+        "what movies has lebron james been in",
+        "space jam lebron"
+      ],
+      "response": "LeBron James starred as himself in 'Space Jam: A New Legacy' (2021) and had a breakout comedic supporting role in Amy Schumer's 'Trainwreck' (2015). He also co-founded the entertainment and media company SpringHill Company."
+    },
+    {
+      "triggers": [
+        "is lebron james a billionaire",
+        "lebron net worth business"
+      ],
+      "response": "Yes, Forbes named LeBron James the first active NBA player to become a billionaire in 2022. Beyond his NBA contracts, his wealth comes from a lifetime Nike deal, SpringHill Company, Blaze Pizza, and Fenway Sports Group (part-owner of Liverpool FC and the Boston Red Sox)."
+    },
+    {
+      "triggers": [
+        "funniest lebron james memes",
+        "lebron memes"
+      ],
+      "response": "LeBron James is one of the most memed athletes on the internet, famous for templates like 'LeBron's hairline', 'Taco Tuesday', 'Wanna Sprite Cranberry?', 'LeGM', 'He Boomed Me', and 'LeBron Smiling Through It All'. His memes span nearly two decades of NBA culture, blending his intense on-court expressions with wholesome dad humor and dramatic free-agency moments. One of these memes is also lelbron. 'Lelbron' is a classic photoshop meme featuring a distorted, grinning close-up of LeBron James wearing thick black-rimmed glasses superimposed onto absurd backgrounds and reaction images. Originating on basketball forums in the early 2010s, it remains a staple reaction face on NBA Twitter and Reddit."
+    },
+    {
+      "triggers": [
+        "wanna sprite cranberry meme",
+        "sprite cranberry lebron"
+      ],
+      "response": "'Wanna Sprite Cranberry?' is a viral holiday meme originating from a 2017 Sprite commercial featuring an animated claymation LeBron James bursting into a house to offer a Sprite Cranberry. The ad's catchy jingle ('It's the thirst, thirstiest time of the year') resurfaces every November and December across TikTok, YouTube, and X."
+    },
+    {
+      "triggers": [
+        "taco tuesday meme",
+        "lebron taco tuesday"
+      ],
+      "response": "'Taco Tuesday' became a signature LeBron meme in 2019 after he began posting enthusiastic, loud Instagram videos celebrating family taco nights with his catchphrase 'Taco Tuesdaaaay!' LeBron even filed a trademark application for 'Taco Tuesday' in 2019, though it was denied because the phrase was deemed too common."
+    },
+    {
+      "triggers": [
+        "legm meme",
+        "why do fans call lebron legm"
+      ],
+      "response": "'LeGM' is a running NBA joke portraying LeBron James as the shadow General Manager of every team he plays for, humorously accusing him of orchestrating trades and roster signings. Fans frequently photoshop LeBron in a suit holding a clipboard or making phone calls whenever a team makes a mid-season trade."
+    },
+    {
+      "triggers": [
+        "he boomed me meme",
+        "jayson tatum boomed lebron"
+      ],
+      "response": "'He Boomed Me' comes from a 2018 viral report claiming LeBron said of rookie Jayson Tatum after getting dunked on: 'He got me. That f***ing Tatum boomed me. He's so good' (repeated four times), adding Tatum to the list of players he wanted to work out with that summer. The quote became a classic copy-pasta template used across sports and gaming communities whenever someone gets outplayed."
+    },
+    {
+      "triggers": [
+        "jr smith lebron meme",
+        "lebron pointing at jr smith"
+      ],
+      "response": "The J.R. Smith meme captures LeBron's stunned, exasperated reaction with his arms outstretched in Game 1 of the 2018 NBA Finals after teammate J.R. Smith dribbled out the clock thinking the Cavaliers were ahead. The screenshot is universally used online as a reaction image for utter disbelief when a coworker or teammate makes an obvious blunder."
+    },
+    {
+      "triggers": [
+        "lebron hairline meme",
+        "lebron headband"
+      ],
+      "response": "For years, NBA fans joked about LeBron James's receding hairline and how his signature headband kept moving higher up his forehead before he eventually ditched the headband and shaved his head. Jokes ranged from comparing his hairline to the NBA logo to claiming his headband had its own MVP case."
+    },
+    {
+      "triggers": [
+        "lance stephenson blowing in lebron ear meme",
+        "lance stephenson lebron"
+      ],
+      "response": "During Game 5 of the 2014 Eastern Conference Finals, Indiana Pacers guard Lance Stephenson leaned in and blew air directly into LeBron James's ear, prompting a calm, bemused smirk from LeBron. The clip became an instant reaction GIF for staying unbothered while someone tries desperately to annoy you—and became even funnier when the two later became teammates on the Lakers."
+    },
+    {
+      "triggers": [
+        "lebron smiling through it all meme",
+        "cant believe this is my life lebron"
+      ],
+      "response": "'Smiling Through It All! Can't Believe This Is My Life' comes from a wholesome 2019 Instagram selfie LeBron posted with a huge grin while drinking wine, which fans turned into an ironic reaction meme for surviving chaotic or stressful days. People frequently pair the selfie with captions about pretending everything is fine when life is falling apart."
+    },
+    {
+      "triggers": [
+        "how does this affect lebron legacy meme",
+        "lebron legacy meme"
+      ],
+      "response": "'How does this affect LeBron's legacy?' is a satirical catchphrase mocking sports talk shows (like First Take and Undisputed) for tying completely unrelated world events or minor games to LeBron James's all-time ranking. Online, users reply with the phrase under everything from historical events to cooking fails."
+    },
+    {
+      "triggers": [
+        "lebron lying meme",
+        "lebron capping"
+      ],
+      "response": "'LeBron Lying' (or 'LeCap') is an internet joke compiling moments where LeBron casually claimed to have predicted big events—like Kobe Bryant's 81-point game or Migos' success—or pretended to read the first page of thick books. Photos of LeBron reading the very first page of books like 'The Autobiography of Malcolm X' or 'The Godfather' in locker rooms became a beloved running gag."
+    },
+    {
+      "triggers": [
+        "bronny stare meme",
+        "lebron intense stare"
+      ],
+      "response": "The 'Unflinching Gaze' meme uses a tight close-up of LeBron mid-game with his jaw clenched and eyes narrowed in intense focus, paired with trivial captions about everyday minor inconveniences. The humor comes from contrasting his Game 7 intensity with mundane situations like waiting for food in the microwave."
     }
   ],
   "synonyms": [
