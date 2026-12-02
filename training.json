@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T14:34:49.001Z",
+  "updated": "2026-12-02T14:48:02.121Z",
   "entries": [
     {
       "triggers": [
@@ -1158,6 +1158,17 @@
       "Hello.",
       "Hi there.",
       "How is your day?"
-    ]
+    ],
+    "intros": [
+      "Thinking..."
+    ],
+    "agreements": [
+      "Opening now."
+    ],
+    "thanks": [
+      "You are very welcome.",
+      "No problem!"
+    ],
+    "fallback": "I do not know about that subject yet. Feel free to leave feedback using the \"👎 Wrong answer?\" button."
   }
 }
