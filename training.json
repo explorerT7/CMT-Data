@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated": "2026-12-02T15:51:01.954Z",
+  "updated": "2026-12-03T00:54:26.754Z",
   "entries": [
     {
       "triggers": [
@@ -1364,6 +1364,125 @@
         "lebron intense stare"
       ],
       "response": "The 'Unflinching Gaze' meme uses a tight close-up of LeBron mid-game with his jaw clenched and eyes narrowed in intense focus, paired with trivial captions about everyday minor inconveniences. The humor comes from contrasting his Game 7 intensity with mundane situations like waiting for food in the microwave."
+    },
+    {
+      "triggers": [
+        "best practices for passwords",
+        "password security tips"
+      ],
+      "response": "Use long, unique passwords (at least 12–16 characters) for every account, store them in a reputable password manager, and never reuse passwords across sites. Combining random unrelated words into a passphrase (like 'purple-giraffe-umbrella-42') makes passwords both strong and easy to remember."
+    },
+    {
+      "triggers": [
+        "two factor authentication",
+        "why should i use 2fa"
+      ],
+      "response": "Two-factor authentication (2FA) adds a second layer of security beyond your password, requiring a temporary code from an authenticator app or hardware security key to log in. Authenticator apps (such as Google Authenticator or Authy) and passkeys are much safer than SMS text message codes, which can be intercepted."
+    },
+    {
+      "triggers": [
+        "i avoid phishing scams",
+        "how to spot fake emails"
+      ],
+      "response": "Always check the sender's actual email address, hover over links to preview the destination URL before clicking, and never download unexpected attachments. Legitimate companies and schools will never ask for your password or payment details via an urgent email or direct message."
+    },
+    {
+      "triggers": [
+        "why should i lock my computer",
+        "locking computer screen"
+      ],
+      "response": "Lock your screen whenever you step away from your computer—even for a minute—to prevent unauthorized access to your accounts and files. Use Windows Key + L on Windows or Control + Command + Q on a Mac for an instant lock."
+    },
+    {
+      "triggers": [
+        "why is public wifi risky",
+        "safe public wifi habits"
+      ],
+      "response": "Public Wi-Fi networks at cafes, airports, or hotels are often unencrypted, meaning attackers on the same network could intercept unencrypted traffic. Avoid banking or entering sensitive passwords on public Wi-Fi, or use a trusted VPN and stick to websites using HTTPS."
+    },
+    {
+      "triggers": [
+        "why are software updates important",
+        "should i update my computer"
+      ],
+      "response": "Software and operating system updates patch newly discovered security vulnerabilities, fix bugs, and keep your computer running smoothly. Enable automatic updates for your operating system, web browser, and antivirus software so critical security fixes install promptly."
+    },
+    {
+      "triggers": [
+        "how should i back up my files",
+        "3-2-1 backup rule"
+      ],
+      "response": "Follow the 3-2-1 backup rule: keep 3 total copies of important data, on 2 different storage types (such as your internal drive and an external hard drive), with 1 copy stored off-site or in the cloud. Regular backups protect your schoolwork, photos, and projects from hardware failure, accidental deletion, or ransomware."
+    },
+    {
+      "triggers": [
+        "i organize files on my computer",
+        "file organization tips"
+      ],
+      "response": "Create a clear, consistent folder hierarchy by year, project, or subject, and use descriptive file names with dates (e.g., '2026-12-02_History_Essay_v2.docx') instead of 'final_final2'. Regularly clearing out your Downloads folder and Desktop keeps your workspace clutter-free and saves storage space."
+    },
+    {
+      "triggers": [
+        "is it safe to download free software",
+        "safe downloading tips"
+      ],
+      "response": "Only download programs, browser extensions, and apps from official websites or verified app stores, and read installation prompts carefully to avoid bundled adware. Pirated software, cracked games, and sketchy browser toolbars are among the most common sources of malware."
+    },
+    {
+      "triggers": [
+        "20-20-20 rule",
+        "how to prevent eye strain on a computer"
+      ],
+      "response": "To reduce digital eye strain, follow the 20-20-20 rule: every 20 minutes, look at something at least 20 feet away for at least 20 seconds. Adjusting screen brightness to match room lighting and increasing text size also helps prevent headaches and dry eyes."
+    },
+    {
+      "triggers": [
+        "good computer posture",
+        "desk ergonomics tips"
+      ],
+      "response": "Sit with your back supported, feet flat on the floor, elbows bent at roughly 90 degrees, and the top of your monitor at or slightly below eye level about an arm's length away. Good posture prevents neck, shoulder, and wrist strain during long study or gaming sessions."
+    },
+    {
+      "triggers": [
+        "how often should i take breaks from the computer",
+        "computer break tips"
+      ],
+      "response": "Stand up, stretch, and walk around for 5 to 10 minutes every hour to improve circulation and reduce stiffness. Looking away from screens and hydrating regularly also boosts focus and energy."
+    },
+    {
+      "triggers": [
+        "i keep my computer running fast",
+        "computer maintenance tips"
+      ],
+      "response": "Restart your computer at least once a week to clear temporary memory, close unused browser tabs, disable unnecessary startup programs, and keep at least 15–20% of your storage drive free. Full storage drives—especially SSDs—can noticeably slow down system performance."
+    },
+    {
+      "triggers": [
+        "how should i clean my laptop or keyboard",
+        "cleaning computer hardware"
+      ],
+      "response": "Power down and unplug your device before wiping the screen with a dry or slightly damp microfiber cloth, and use compressed air to clear dust from keyboards and cooling vents. Never spray liquid cleaners directly onto a screen or keyboard, and avoid keeping open drinks right next to your laptop."
+    },
+    {
+      "triggers": [
+        "i protect laptop battery health",
+        "battery care tips"
+      ],
+      "response": "Avoid letting your laptop battery drain completely to 0% regularly, keep the device out of extreme heat, and use built-in battery health settings if you keep it plugged in all day. Lithium-ion batteries last longest when kept in moderate temperatures and avoid prolonged heat buildup from blocking air vents on soft beds or blankets."
+    },
+    {
+      "triggers": [
+        "i protect my privacy online",
+        "browser privacy tips"
+      ],
+      "response": "Review privacy settings on social media and apps, limit location tracking, use privacy-respecting browser settings, and remove browser extensions you no longer use. Remember that anything posted online—even in private chats—can be screenshotted or saved permanently."
+    },
+    {
+      "triggers": [
+        "why should i save my work frequently",
+        "shortcut to save files"
+      ],
+      "response": "Press Ctrl + S (Windows) or Command + S (Mac) every few minutes while writing or editing so a sudden power outage or app crash doesn't erase your progress. Turning on AutoSave in cloud editors like Google Docs or Microsoft OneDrive saves changes automatically in real time."
     }
   ],
   "synonyms": [
